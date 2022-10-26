@@ -21,7 +21,7 @@ public class CombiningStrings {
      
       
       
-     ** secretID = firstName+" "+lastName;**
+   ###   secretID = firstName+" "+lastName;
       
 
       System.out.println(secretID);
