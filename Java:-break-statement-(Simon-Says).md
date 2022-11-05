@@ -35,3 +35,19 @@ public class SimonSays {
 
 
 }
+
+
+---------------------------------------------------
+## Output:
+
+### Testing simonPattern: RRGBRYYBGY and userPattern: RRGBBRYBGY
+Your output
+userScore: 4
+
+### Testing simonPattern: RRRRRRRRRR and userPattern: RRRRRRRRRY
+Your output
+userScore: 9
+
+### Testing simonPattern: YBYBYBRRRR and userPattern: GGGGGGGGGG
+Your output
+userScore: 0
